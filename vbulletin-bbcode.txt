@@ -1,0 +1,16 @@
+vBulletin 5 / 6: AdminCP > Settings > BB Code Manager > Add new BB code
+
+Title: FileHost.net video
+BB Code Tag Name: filehost
+Replacement:
+<iframe src="https://filehost.net/e/{param}" width="640" height="360" frameborder="0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+Example: [filehost]abc123[/filehost]
+Description: FileHost.net video player
+Use {option}: No
+Remove Tag If Empty: Yes
+Disable BB Code Within This BB Code: Yes
+Disable Smilies Within This BB Code: Yes
+Disable Word Wrap Within This BB Code: Yes
+Disable Automatic Link Parsing Within This BB Code: Yes
+
+Example: for https://filehost.net/v/abc123 write [filehost]abc123[/filehost]

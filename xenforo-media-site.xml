@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bb_code_media_sites>
+  <site media_site_id="filehost" site_title="FileHost.net" site_url="https://filehost.net" match_is_regex="0" match_callback_class="" match_callback_method="" embed_html_callback_class="" embed_html_callback_method="" oembed_enabled="0" oembed_api_endpoint="" oembed_url_scheme="" oembed_retain_scripts="0" supported="1" active="1" addon_id="">
+    <match_urls><![CDATA[filehost.net/v/{$id}
+filehost.net/e/{$id}
+filehost.net/d/{$id}]]></match_urls>
+    <embed_html><![CDATA[<div class="bbMediaWrapper"><div class="bbMediaWrapper-inner"><iframe src="https://filehost.net/e/{$id}" width="560" height="315" frameborder="0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="true"></iframe></div></div>]]></embed_html>
+  </site>
+</bb_code_media_sites>

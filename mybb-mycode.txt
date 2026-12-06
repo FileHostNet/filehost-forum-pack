@@ -1,0 +1,15 @@
+MyBB 1.8: ACP > Configuration > MyCode > Add New MyCode
+
+Title: FileHost.net video
+Short Description: Plays pasted FileHost.net links
+
+Regular Expression:
+\[url\]https?://(?:www\.)?filehost\.net/[dev]/([A-Za-z0-9_-]+)\[/url\]
+
+Replacement:
+<iframe src="https://filehost.net/e/$1" width="640" height="360" frameborder="0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Enabled: Yes
+
+Add a second MyCode with this expression for links pasted without [url] tags:
+(?<![=\]/])https?://(?:www\.)?filehost\.net/[dev]/([A-Za-z0-9_-]+)

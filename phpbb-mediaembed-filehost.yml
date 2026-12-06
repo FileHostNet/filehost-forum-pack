@@ -1,0 +1,11 @@
+# phpBB "Media Embed" extension (phpbb/mediaembed): custom site.
+# Copy this file to ext/phpbb/mediaembed/customsites/ and enable "filehost" in
+# ACP > Extensions > Media Embed > Manage sites.
+filehost:
+    host: filehost.net
+    example: https://filehost.net/v/abc123
+    extract: "!filehost\\.net/[dev]/(?'id'[-\\w]+)!"
+    iframe:
+        width: 640
+        height: 360
+        src: https://filehost.net/e/{@id}

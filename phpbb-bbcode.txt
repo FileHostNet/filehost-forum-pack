@@ -1,0 +1,14 @@
+phpBB 3.3: ACP > Posting > BBCodes > Add a new BBCode
+
+BBCode usage:
+[filehost]{IDENTIFIER}[/filehost]
+
+HTML replacement:
+<iframe src="https://filehost.net/e/{IDENTIFIER}" width="640" height="360" frameborder="0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+
+Help line:
+FileHost.net video: [filehost]code[/filehost]
+
+Display on posting page: yes
+
+Example: for https://filehost.net/v/abc123 write [filehost]abc123[/filehost]
