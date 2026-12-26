@@ -4,12 +4,12 @@ Title: FileHost.net video
 Short Description: Plays pasted FileHost.net links
 
 Regular Expression:
-\[url\]https?://(?:www\.)?filehost\.net/[dev]/([A-Za-z0-9_-]+)\[/url\]
+\[url\]https?://(?:www\.)?filehost\.net/[dev]/([A-Za-z0-9_-]+)/?(?:[?#][^\s\[\]<"]*)?\[/url\]
 
 Replacement:
-<iframe src="https://filehost.net/e/$1" width="640" height="360" frameborder="0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<iframe src="https://filehost.net/e/$1" style="display:block;width:100%;max-width:640px;height:auto;aspect-ratio:16/9;border:0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Enabled: Yes
 
-Add a second MyCode with this expression for links pasted without [url] tags:
-(?<![=\]/])https?://(?:www\.)?filehost\.net/[dev]/([A-Za-z0-9_-]+)
+Add a second MyCode with the same replacement and this expression, for links pasted without [url] tags:
+(?<![=\]/">])https?://(?:www\.)?filehost\.net/[dev]/([A-Za-z0-9_-]+)/?(?:[?#][^\s\[\]<"]*)?

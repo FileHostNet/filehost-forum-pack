@@ -1,0 +1,10 @@
+# phpBB "Media Embed" extension (phpbb/mediaembed): site definition.
+# Copy this file to ext/phpbb/mediaembed/collection/sites/ and keep its name: the name is the site's ID.
+name: FileHost.net
+host: filehost.net
+example: https://filehost.net/v/abc123
+extract: "!filehost\\.net/[dev]/(?'id'[-\\w]+)!"
+iframe:
+    width: 640
+    height: 360
+    src: https://filehost.net/e/{@id}

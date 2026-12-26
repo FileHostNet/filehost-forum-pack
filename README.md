@@ -1,8 +1,16 @@
 # FileHost.net forum pack
 
-Turns FileHost.net video links into the player on your forum. Every player view counts for the uploader's earnings.
+Shows FileHost.net videos in the player on your forum. Every player view counts for the uploader's earnings.
 
-Links that work: `https://filehost.net/v/CODE` (watch page) and `https://filehost.net/e/CODE` (player).
+Links that work: `https://filehost.net/v/CODE` (watch page), `https://filehost.net/d/CODE` (download page) and `https://filehost.net/e/CODE` (player).
+
+| Forum | A pasted link becomes a player | File |
+|---|---|---|
+| XenForo 2 | Yes | `xenforo-media-site.xml` |
+| phpBB 3.3 with Media Embed | Yes | `filehost.yml` |
+| phpBB 3.3 without it | No, use `[filehost]CODE[/filehost]` | `phpbb-bbcode.txt` |
+| vBulletin 5 and 6 | No, use `[filehost]CODE[/filehost]` | `vbulletin-bbcode.txt` |
+| MyBB 1.8 | Yes | `mybb-mycode.txt` |
 
 Download the latest `filehost-forum-pack-<version>.zip` from [Releases](../../releases), or get it from [Settings > Integrations](https://filehost.net/dashboard/settings/integrations) on FileHost.net.
 
@@ -16,19 +24,22 @@ Download the latest `filehost-forum-pack-<version>.zip` from [Releases](../../re
 
 With the Media Embed extension (phpbb/mediaembed, recommended):
 
-1. Copy `phpbb-mediaembed-filehost.yml` to `ext/phpbb/mediaembed/customsites/`.
-2. ACP > Extensions > Media Embed > Manage sites: tick `filehost` and submit.
-3. Pasted links play in place.
+1. Copy `filehost.yml` to `ext/phpbb/mediaembed/collection/sites/`. Keep the file name.
+2. ACP > General: purge the cache.
+3. ACP > Posting > Media Embed > Manage sites: tick `FileHost.net` and submit.
+4. Pasted links play in place, in new posts.
 
-Without the extension, add a custom BBCode in ACP > Posting > BBCodes with the values from `phpbb-bbcode.txt`.
+Copy the file again after an update of the extension. Do not add the BBCode below as well: a BBCode named `filehost` switches the site off.
+
+Without the extension, add a custom BBCode in ACP > Posting > BBCodes with the values from `phpbb-bbcode.txt`. Posts then need the `[filehost]` tag; pasted links stay links.
 
 ## vBulletin 5 / 6
 
-AdminCP > Settings > BB Code Manager > Add new BB code, with the values from `vbulletin-bbcode.txt`.
+AdminCP > Settings > BB Code Manager > Add new BB code, with the values from `vbulletin-bbcode.txt`. Posts need the `[filehost]` tag; pasted links stay links.
 
 ## MyBB 1.8
 
-ACP > Configuration > MyCode > Add new MyCode, with the values from `mybb-mycode.txt`. Pasted links then play in place.
+ACP > Configuration > MyCode > Add new MyCode, twice, with the values from `mybb-mycode.txt`. Pasted links then play in place.
 
 ## Invision Community, Discourse, WordPress and others
 

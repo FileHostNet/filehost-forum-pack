@@ -3,7 +3,7 @@ vBulletin 5 / 6: AdminCP > Settings > BB Code Manager > Add new BB code
 Title: FileHost.net video
 BB Code Tag Name: filehost
 Replacement:
-<iframe src="https://filehost.net/e/{param}" width="640" height="360" frameborder="0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<iframe src="https://filehost.net/e/{param}" style="display:block;width:100%;max-width:640px;height:auto;aspect-ratio:16/9;border:0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 Example: [filehost]abc123[/filehost]
 Description: FileHost.net video player
 Use {option}: No
@@ -14,3 +14,4 @@ Disable Word Wrap Within This BB Code: Yes
 Disable Automatic Link Parsing Within This BB Code: Yes
 
 Example: for https://filehost.net/v/abc123 write [filehost]abc123[/filehost]
+Pasted links stay links; posts need the [filehost] tag.

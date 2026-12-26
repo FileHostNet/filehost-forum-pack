@@ -4,7 +4,7 @@ BBCode usage:
 [filehost]{IDENTIFIER}[/filehost]
 
 HTML replacement:
-<iframe src="https://filehost.net/e/{IDENTIFIER}" width="640" height="360" frameborder="0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<iframe src="https://filehost.net/e/{IDENTIFIER}" style="display:block;width:100%;max-width:640px;height:auto;aspect-ratio:16/9;border:0" scrolling="no" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Help line:
 FileHost.net video: [filehost]code[/filehost]
@@ -12,3 +12,6 @@ FileHost.net video: [filehost]code[/filehost]
 Display on posting page: yes
 
 Example: for https://filehost.net/v/abc123 write [filehost]abc123[/filehost]
+
+Only for boards without the Media Embed extension: a BBCode named "filehost" switches off the FileHost.net site there.
+Pasted links stay links with this BBCode; posts need the [filehost] tag.
